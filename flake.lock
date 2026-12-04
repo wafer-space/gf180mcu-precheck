@@ -45,11 +45,11 @@
         "nix-eda": "nix-eda"
       },
       "locked": {
-        "lastModified": 1795680397,
-        "narHash": "sha256-GcwOuHEQ4fENMippdqBxyeiuJRj8wtLaF+rg6P0AznY=",
+        "lastModified": 1796243223,
+        "narHash": "sha256-OLaEYVbreJgFQqvj9QhdkLyqjoXUzWxhTtOcCnwCVQA=",
         "owner": "librelane",
         "repo": "librelane",
-        "rev": "525d3b4ae4c61a4eda5da53f46055296c446418d",
+        "rev": "d6d652bb63ce6623bced2d0af418b4969e2da1d3",
         "type": "github"
       },
       "original": {
